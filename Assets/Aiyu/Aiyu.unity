@@ -5424,9 +5424,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.00022798435
+    x: 0.00057955633
     y: 0
-    width: 0.999544
+    width: 0.99884087
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
@@ -5667,10 +5667,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1168317814}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 15, y: 0}
+  m_SizeDelta: {x: 160, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &323514501
 CanvasRenderer:
@@ -22389,9 +22389,9 @@ RectTransform:
   - {fileID: 323514499}
   m_Father: {fileID: 1733304332}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 424, y: -80}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 424, y: -440}
   m_SizeDelta: {x: 160, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1168317815
@@ -26019,10 +26019,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1744874854}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 15, y: 0}
+  m_SizeDelta: {x: 160, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1420716974
 MonoBehaviour:
@@ -26057,10 +26057,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Config
+  m_text: "\u8A2D\u5B9A"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 54bfbe299102e32428cce9c39143a397, type: 2}
-  m_sharedMaterial: {fileID: -1686075178704036061, guid: 54bfbe299102e32428cce9c39143a397, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ddb771ef1b9bb9a4c94256c7e2cf6341, type: 2}
+  m_sharedMaterial: {fileID: -6795263015693490519, guid: ddb771ef1b9bb9a4c94256c7e2cf6341, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -26826,10 +26826,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1660411217}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 15, y: 0}
+  m_SizeDelta: {x: 160, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1481932005
 CanvasRenderer:
@@ -26872,10 +26872,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Load
+  m_text: "\u8F09\u5165\u904A\u6232"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 54bfbe299102e32428cce9c39143a397, type: 2}
-  m_sharedMaterial: {fileID: -1686075178704036061, guid: 54bfbe299102e32428cce9c39143a397, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ddb771ef1b9bb9a4c94256c7e2cf6341, type: 2}
+  m_sharedMaterial: {fileID: -6795263015693490519, guid: ddb771ef1b9bb9a4c94256c7e2cf6341, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -27394,10 +27394,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 890588582}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 15, y: 0}
+  m_SizeDelta: {x: 160, y: 59.66}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1517643638
 CanvasRenderer:
@@ -27440,10 +27440,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Gallery
+  m_text: "\u5716\u7247\u6536\u85CF"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 54bfbe299102e32428cce9c39143a397, type: 2}
-  m_sharedMaterial: {fileID: -1686075178704036061, guid: 54bfbe299102e32428cce9c39143a397, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ddb771ef1b9bb9a4c94256c7e2cf6341, type: 2}
+  m_sharedMaterial: {fileID: -6795263015693490519, guid: ddb771ef1b9bb9a4c94256c7e2cf6341, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -28660,9 +28660,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.00022798435
+    x: 0.00057955633
     y: 0
-    width: 0.999544
+    width: 0.99884087
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
@@ -31296,7 +31296,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2143584125837662864, guid: 12d16ace6abd4e54fb0ae9b71fa77edc, type: 3}
+  m_Sprite: {fileID: -2247659846948671829, guid: 03d2a0fee25e0d14ca30928d96cab98c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
