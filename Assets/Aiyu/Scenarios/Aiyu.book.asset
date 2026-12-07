@@ -36,8 +36,8 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - Bg
-      - "\u6821\u5712\u5927\u9580"
+      - Bgm
+      - BGM02
       - 
       - 
       isEmpty: 0
@@ -45,6 +45,16 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 2
       debugIndex: 2
+      strings:
+      - Bg
+      - "\u6821\u5712\u5927\u9580"
+      - 
+      - 
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
       strings:
       - Character
       - "\u91D1\u9AEE\u96D9\u99AC\u5C3E\u5C11\u5973-1"
@@ -54,26 +64,35 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u518D\u4E0D\u505A\u5C08\u984C"
-      isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 3
-      debugIndex: 3
-      strings:
-      - CharacterOff
+      - "\u5728\u4E0D\u505A\u5C08\u984C"
+      - 
+      - "\u5728\u4E0D\u505A\u5C08\u984C"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 4
       debugIndex: 4
       strings:
-      - BgOff
+      - CharacterOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 5
       debugIndex: 5
+      strings:
+      - StopBgm
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
       strings:
       - Character
       - "\u91D1\u9AEE\u96D9\u99AC\u5C3E\u5C11\u5973-2\u958B\u5FC3"
@@ -84,19 +103,21 @@ MonoBehaviour:
       - 
       - 
       - "\u5C31\u8981\u5B8C\u86CB\u4E86"
+      - 
+      - "\u5C31\u8981\u5B8C\u86CB\u4E86"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 6
-      debugIndex: 6
+    - rowIndex: 8
+      debugIndex: 8
       strings:
       - Bg
       - "\u6559\u5BA4"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 7
-      debugIndex: 7
+    - rowIndex: 9
+      debugIndex: 9
       strings:
       - Character
       - "\u5C11\u59732\u8868\u60C5\u96C6-1"
@@ -107,18 +128,68 @@ MonoBehaviour:
       - 
       - 
       - "\u56DE\u5BB6\u60F3\u5287\u60C5\u56C9~"
+      - 
+      - "\u56DE\u5BB6\u60F3\u5287\u60C5\u56C9~"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 8
-      debugIndex: 8
+    - rowIndex: 10
+      debugIndex: 11
       strings:
-      - CharacterOff
+      - Sprite
+      - EventImage
+      - Event01
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 9
-      debugIndex: 28
+    - rowIndex: 11
+      debugIndex: 12
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 13
+      strings:
+      - SpriteOff
+      - EventImage
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 13
+      debugIndex: 14
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6B50\u662F\u82B1\u82B1"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 15
+      strings:
+      - Selection
+      - '*StoryA'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 15
+      debugIndex: 16
+      strings:
+      - Selection
+      - '*StoryB'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 16
+      debugIndex: 30
       strings:
       - EndScenario
       isEmpty: 0
@@ -126,7 +197,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Aiyu/Scenarios/Aiyu.xls:Start
     type: 1
-    textLength: 194
+    textLength: 301
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c432b060a2c88c5439fe3b6fac3c936c, type: 3}
     entityIndexTbl: 
@@ -293,7 +364,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - 1
       - 
       - "\u6821\u5712\u5927\u9580.png"
       isEmpty: 0
@@ -308,15 +379,30 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - 1
       - 
       - "\u6559\u5BA4.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Event/\u82B1"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Aiyu/Scenarios/Aiyu.xls:Texture
     type: 1
-    textLength: 136
+    textLength: 158
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c432b060a2c88c5439fe3b6fac3c936c, type: 3}
   - rows:
@@ -559,9 +645,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - BGM02
+      - BGM02
+      - Bgm
+      - BGM02.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Aiyu/Scenarios/Aiyu.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 59
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c432b060a2c88c5439fe3b6fac3c936c, type: 3}
   - rows:
@@ -691,8 +787,8 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - Bg
-      - "\u6821\u5712\u5927\u9580"
+      - Bgm
+      - BGM02
       - 
       - 
       isEmpty: 0
@@ -700,6 +796,16 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 2
       debugIndex: 2
+      strings:
+      - Bg
+      - "\u6821\u5712\u5927\u9580"
+      - 
+      - 
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
       strings:
       - Character
       - "\u91D1\u9AEE\u96D9\u99AC\u5C3E\u5C11\u5973-1"
@@ -709,26 +815,35 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u518D\u4E0D\u505A\u5C08\u984C"
-      isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 3
-      debugIndex: 3
-      strings:
-      - CharacterOff
+      - "\u5728\u4E0D\u505A\u5C08\u984C"
+      - 
+      - "\u5728\u4E0D\u505A\u5C08\u984C"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 4
       debugIndex: 4
       strings:
-      - BgOff
+      - CharacterOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 5
       debugIndex: 5
+      strings:
+      - StopBgm
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
       strings:
       - Character
       - "\u91D1\u9AEE\u96D9\u99AC\u5C3E\u5C11\u5973-2\u958B\u5FC3"
@@ -739,19 +854,21 @@ MonoBehaviour:
       - 
       - 
       - "\u5C31\u8981\u5B8C\u86CB\u4E86"
+      - 
+      - "\u5C31\u8981\u5B8C\u86CB\u4E86"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 6
-      debugIndex: 6
+    - rowIndex: 8
+      debugIndex: 8
       strings:
       - Bg
       - "\u6559\u5BA4"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 7
-      debugIndex: 7
+    - rowIndex: 9
+      debugIndex: 9
       strings:
       - Character
       - "\u5C11\u59732\u8868\u60C5\u96C6-1"
@@ -762,20 +879,9 @@ MonoBehaviour:
       - 
       - 
       - "\u56DE\u5BB6\u60F3\u5287\u60C5\u56C9~"
+      - 
+      - "\u56DE\u5BB6\u60F3\u5287\u60C5\u56C9~"
       isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 8
-      debugIndex: 8
-      strings:
-      - CharacterOff
-      isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 9
-      debugIndex: 9
-      strings: []
-      isEmpty: 1
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 10
@@ -786,38 +892,57 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 11
       debugIndex: 11
-      strings: []
-      isEmpty: 1
+      strings:
+      - Sprite
+      - EventImage
+      - Event01
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 12
       debugIndex: 12
-      strings: []
-      isEmpty: 1
+      strings:
+      - WaitInput
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 13
       debugIndex: 13
-      strings: []
-      isEmpty: 1
+      strings:
+      - SpriteOff
+      - EventImage
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 14
       debugIndex: 14
-      strings: []
-      isEmpty: 1
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6B50\u662F\u82B1\u82B1"
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 15
       debugIndex: 15
-      strings: []
-      isEmpty: 1
+      strings:
+      - Selection
+      - '*StoryA'
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 16
       debugIndex: 16
-      strings: []
-      isEmpty: 1
+      strings:
+      - Selection
+      - '*StoryB'
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 17
@@ -888,6 +1013,18 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 28
       debugIndex: 28
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 29
+      debugIndex: 29
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 30
+      debugIndex: 30
       strings:
       - EndScenario
       isEmpty: 0
@@ -895,6 +1032,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Aiyu/Scenarios/Aiyu.xls:Start
     type: 1
-    textLength: 194
+    textLength: 301
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c432b060a2c88c5439fe3b6fac3c936c, type: 3}

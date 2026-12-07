@@ -177,7 +177,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - 1
       - 
       - "\u6821\u5712\u5927\u9580.png"
       isEmpty: 0
@@ -192,15 +192,30 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - 1
       - 
       - "\u6559\u5BA4.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Event/\u82B1"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Aiyu/Scenarios/Aiyu.xls:Texture
     type: 1
-    textLength: 136
+    textLength: 158
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c432b060a2c88c5439fe3b6fac3c936c, type: 3}
   - rows:
@@ -443,9 +458,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - BGM02
+      - BGM02
+      - Bgm
+      - BGM02.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Aiyu/Scenarios/Aiyu.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 59
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c432b060a2c88c5439fe3b6fac3c936c, type: 3}
   - rows:
